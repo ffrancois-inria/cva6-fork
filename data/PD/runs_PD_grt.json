@@ -1,5 +1,62 @@
 [
   {
+    "id": 49128568864,
+    "run_attempt": 1,
+    "run_number": 31,
+    "conclusion": "failure",
+    "event": "schedule",
+    "pr_number": null,
+    "display_title": "OR-flow-grt",
+    "html_url": "https://github.com/ffrancois-inria/cva6-fork/actions/runs/49128568864",
+    "head_branch": "master",
+    "head_sha": "64773359",
+    "commit_subject": "ci/OR-flow: give the GRT flow its own disk cache",
+    "actor": "ffrancois-inria",
+    "created_at": "2026-12-13T15:34:52Z",
+    "duration_seconds": 138,
+    "total_flows": 3,
+    "passed_flows": 0,
+    "failed_flows": 3,
+    "flows": [
+      {
+        "arch": "RV64",
+        "config": "cv64a6_imafdc_sv39_hpdcache",
+        "conclusion": "failure",
+        "html_url": "https://github.com/ffrancois-inria/cva6-fork/actions/runs/49128568864/job/151126026933",
+        "duration_seconds": 134,
+        "raw_json_path": null,
+        "logs_zip_path": "./PD-data/raw/49128568864/RV64_cv64a6_imafdc_sv39_hpdcache_logs.zip",
+        "metrics": {},
+        "error": "no metrics artifact (job failed before upload)"
+      },
+      {
+        "arch": "RV32",
+        "config": "cv32a65x",
+        "conclusion": "failure",
+        "html_url": "https://github.com/ffrancois-inria/cva6-fork/actions/runs/49128568864/job/151126026974",
+        "duration_seconds": 121,
+        "raw_json_path": null,
+        "logs_zip_path": "./PD-data/raw/49128568864/RV32_cv32a65x_logs.zip",
+        "metrics": {},
+        "error": "no metrics artifact (job failed before upload)"
+      },
+      {
+        "arch": "RV64",
+        "config": "cv64a6_imafdc_sv39_hpdcache_wb",
+        "conclusion": "failure",
+        "html_url": "https://github.com/ffrancois-inria/cva6-fork/actions/runs/49128568864/job/151126026775",
+        "duration_seconds": 103,
+        "raw_json_path": null,
+        "logs_zip_path": "./PD-data/raw/49128568864/RV64_cv64a6_imafdc_sv39_hpdcache_wb_logs.zip",
+        "metrics": {},
+        "error": "no metrics artifact (job failed before upload)"
+      }
+    ],
+    "build_params": {
+      "ABC_CLOCK_PERIOD_IN_PS": "4000"
+    }
+  },
+  {
     "id": 47635700420,
     "run_attempt": 1,
     "run_number": 30,
